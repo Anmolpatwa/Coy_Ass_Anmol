@@ -12,6 +12,7 @@ A mobile-first swipe discovery demo built with React, Express and MongoDB Atlas.
 3. Copy the Node.js connection string.
 4. Copy to `server/.env` and set `MONGODB_URI`.
 
+
 ## 2. Install dependencies
 Open two terminals:
 
